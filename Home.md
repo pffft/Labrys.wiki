@@ -18,6 +18,7 @@ Our dungeon generation is heavily based on the concept of [Wang tiles](https://e
 Wang tiles are a neat mathematical concept that let you make large, interesting looking images from a small set of tiles. Imagine bathroom tiles: little squares that have some paint on them. If you paint them in such a way that edges have the same color, then you can place two tiles together to produce a seamless transition. By being clever about how you paint them, it only takes a handful of unique tile patterns to make an interesting design. The above image was generated from just these tiles:
 
 ![Blob Wang tile set](http://www.cr31.co.uk/stagecast/art/blob/wang-2e2c/21.gif)
+(TODO fix this to be an actual image of the tileset)
 
 There are a lot of different variations of Wang tiles, with different descriptions of how they connect together. Labrys uses the "blob" variant (in mathematical terms, a 2-edge, 2-corner Wang tile), which can be used to describe "rooms" and "corridors". By replacing the blue in the above images with a background, and the yellow with a some sort of a room, we can produce interesting looking maps:
 
