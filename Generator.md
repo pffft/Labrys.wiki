@@ -8,7 +8,7 @@ Here's a general overview of the algorithm.
 2. Initialize the starting room (currently a single Tile, but later we'll have a hook for choosing the start).
 3. Pick some ending condition for generation. Right now this condition is just "count to 100", but will be customizable later.
 4. While the ending condition is not met:
-4a. Pick the next `Feature` (using the specified instance of `IFeatureSelector`). 
-4b. Pick a position to try to place the selected `Feature` (using an `IPositionSelector`). 
-4c. Compute every possible way the given `Feature` can be placed at the selected position. A `Feature` can have multiple external connection points, and there are multiple orientations a `Feature` can have. This computation does the heavy lifting and finds every way a `Feature` can be placed, and stores these results in a `List<Feature.Configuration>`.
-4d. Pick one of the valid `Configuration`s (using an `IConfigurationSelector`).
+    1. Pick the next `Feature` (using the specified instance of `IFeatureSelector`). 
+    2. Pick a position to try to place the selected `Feature` (using an `IPositionSelector`). 
+    3. Compute every possible way the given `Feature` can be placed at the selected position. A `Feature` can have multiple external connection points, and there are multiple orientations a `Feature` can have. This computation does the heavy lifting and finds every way a `Feature` can be placed, and stores these results in a `List<Feature.Configuration>`.
+    4. Pick one of the valid `Configuration`s (using an `IConfigurationSelector`).
