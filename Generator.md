@@ -1,11 +1,11 @@
-The Generator is the primary entry point for Labrys dungeon generation. Generator is a singleton Monobehavior, which runs the main `Generate` method when the `Start` method is called by Unity.
+The Generator is the primary entry point for Labrys dungeon generation. Generator is a singleton Monobehavior, which runs the main `Generate()` method when the `Start()` method is called by Unity.
 
 ### Generate method
 
 Here's a general overview of the algorithm.
 
 1. Load in every `Feature` we know about (currently a static list, but later we'll have a better solution).
-2. Initialize the starting room (currently a single Tile, but later we'll have a hook for choosing the start).
+2. Initialize the starting room (currently a single `Tile`, but later we'll have a hook for choosing the start).
 3. Pick some ending condition for generation. Right now this condition is just "count to 100", but will be customizable later.
 4. While the ending condition is not met:
     1. Pick the next `Feature` (using the specified instance of [`IFeatureSelector`](https://github.com/pffft/Labrys/wiki/IFeatureSelector)). 
