@@ -4,7 +4,7 @@ By default, Labrys comes with a single concrete implementation of this interface
 
 ### `Initialize(Feature[] features)`
 
-This method is an initialization hook. The Feature array passed in contains every `Feature` that `Generator` knows about. The intention is for custom implementations to clone the input array, and prune the copy locally. Future calls to `Select` could then reference the pruned feature list.
+This method is an initialization hook. The Feature array passed in contains every `Feature` that [`Generator`](#Generator) knows about. The intention is for custom implementations to clone the input array, and prune the copy locally. Future calls to `Select` could then reference the pruned feature list.
 
 ### `Select(Feature[] features)`
 
